@@ -1,0 +1,6 @@
+{
+  "name": "The New Covenant",
+  "description": "Orthodox Christian spiritual education app with live voice discussions, community chat, document and audio libraries, monitored exams, and personal study topics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
